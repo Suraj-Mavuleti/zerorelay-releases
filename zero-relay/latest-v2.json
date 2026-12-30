@@ -1,0 +1,12 @@
+{
+  "version": "1.0.1",
+  "notes": "- Initial standalone ZeroRelay release by Zero Industries\n- Authentic offline Apple Live Voicemail voice, dialogue, 950 Hz tone, and frosted-glass real-time live transcription\n- Full-screen incoming call screen with Voicemail button, quick SMS replies, and mid-voicemail Accept barge-in\n- Companion Standby Mode with floating Send to Voicemail button\n- Standalone background self-updater with SHA-256 and certificate verification",
+  "apk": "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.1",
+  "size": 14404723,
+  "sha256": "99815862bffd63b82f7fc208abdcc5e5caa51eb0cf955de059fd3ddf4348e41b",
+  "mirrors": [
+    "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.1",
+    "https://raw.githubusercontent.com/Suraj-Mavuleti/zerorelay-releases/main/zero-relay/download/ZeroRelay.apk",
+    "https://github.com/Suraj-Mavuleti/zerorelay-releases/releases/download/v1.0.1/ZeroRelay-1.0.1.apk"
+  ]
+}
