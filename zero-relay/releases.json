@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.0.4",
+    "date": "2026-12-31T04:20:16Z",
+    "notes": "- Broadcast-grade voice loudness normalization (WavVoiceNormalizer) for crystal-clear caller playback on quiet cellular VOICE_DOWNLINK streams without affecting live transcription\n- Transparent auto-boost for existing Inbox voicemails on first playback + gentle LoudnessEnhancer lift\n- Android 13 (API 33) & Xiaomi MIUI 14 compatibility fix for AudioTrack.Builder.setContext and MediaTek incall_music_uplink Telephony TX routing\n- Improved setsid daemon launch and MIUI USB Charging-only persistence guidance"
+  },
+  {
     "version": "1.0.2",
     "date": "2026-12-31T03:56:03Z",
     "notes": "- Built-in first-party Silent Digital Audio Engine (UID 2000 daemon compiled inside ZeroRelay — zero third-party apps, no root)\n- 100% silent voicemail screening on your phone: speakerphone stays OFF, physical mic stays muted so callers never hear your voice\n- Digital telephony uplink injection with 3 selectable HAL strategies (Call Assistant, In-Call Music, Voice Comm) + live HAL Diagnostics in Tuning\n- Digital VOICE_DOWNLINK / VOICE_CALL caller capture with lossless WAV recording and on-device live transcription\n- Clean post-call audio restore without forcing speakerphone on"

@@ -1,12 +1,12 @@
 {
-  "version": "1.0.2",
-  "notes": "- Built-in first-party Silent Digital Audio Engine (UID 2000 daemon compiled inside ZeroRelay — zero third-party apps, no root)\n- 100% silent voicemail screening on your phone: speakerphone stays OFF, physical mic stays muted so callers never hear your voice\n- Digital telephony uplink injection with 3 selectable HAL strategies (Call Assistant, In-Call Music, Voice Comm) + live HAL Diagnostics in Tuning\n- Digital VOICE_DOWNLINK / VOICE_CALL caller capture with lossless WAV recording and on-device live transcription\n- Clean post-call audio restore without forcing speakerphone on",
-  "apk": "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.2",
-  "size": 14437487,
-  "sha256": "3e7cfbbdfeab4fb2aff7838da50fd3eee9043dcfbfef9d44466276b6062b42b2",
+  "version": "1.0.4",
+  "notes": "- Broadcast-grade voice loudness normalization (WavVoiceNormalizer) for crystal-clear caller playback on quiet cellular VOICE_DOWNLINK streams without affecting live transcription\n- Transparent auto-boost for existing Inbox voicemails on first playback + gentle LoudnessEnhancer lift\n- Android 13 (API 33) & Xiaomi MIUI 14 compatibility fix for AudioTrack.Builder.setContext and MediaTek incall_music_uplink Telephony TX routing\n- Improved setsid daemon launch and MIUI USB Charging-only persistence guidance",
+  "apk": "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.4",
+  "size": 14437482,
+  "sha256": "02961189278ed588b44b1aa274c1c5645f5cf9c4b679702bb17de1d8750d5a0a",
   "mirrors": [
-    "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.2",
+    "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.4",
     "https://raw.githubusercontent.com/Suraj-Mavuleti/zerorelay-releases/main/zero-relay/download/ZeroRelay.apk",
-    "https://github.com/Suraj-Mavuleti/zerorelay-releases/releases/download/v1.0.2/ZeroRelay-1.0.2.apk"
+    "https://github.com/Suraj-Mavuleti/zerorelay-releases/releases/download/v1.0.4/ZeroRelay-1.0.4.apk"
   ]
 }
