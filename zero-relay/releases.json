@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.0.2",
+    "date": "2026-12-31T03:56:03Z",
+    "notes": "- Built-in first-party Silent Digital Audio Engine (UID 2000 daemon compiled inside ZeroRelay — zero third-party apps, no root)\n- 100% silent voicemail screening on your phone: speakerphone stays OFF, physical mic stays muted so callers never hear your voice\n- Digital telephony uplink injection with 3 selectable HAL strategies (Call Assistant, In-Call Music, Voice Comm) + live HAL Diagnostics in Tuning\n- Digital VOICE_DOWNLINK / VOICE_CALL caller capture with lossless WAV recording and on-device live transcription\n- Clean post-call audio restore without forcing speakerphone on"
+  },
+  {
     "version": "1.0.1",
     "date": "2026-12-30T16:40:05Z",
     "notes": "- Initial standalone ZeroRelay release by Zero Industries\n- Authentic offline Apple Live Voicemail voice, dialogue, 950 Hz tone, and frosted-glass real-time live transcription\n- Full-screen incoming call screen with Voicemail button, quick SMS replies, and mid-voicemail Accept barge-in\n- Companion Standby Mode with floating Send to Voicemail button\n- Standalone background self-updater with SHA-256 and certificate verification"
