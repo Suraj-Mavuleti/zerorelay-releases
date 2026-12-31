@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.0.6",
+    "date": "2026-12-31T05:23:30Z",
+    "notes": "- Added full Calls (Recents) tab with All/Missed filter, consecutive call grouping, durations, and one-tap callbacks\n- Added Contacts tab with live search, Favorites filter, A–Z sections, thumbnails, and multi-number contact sheet\n- Consolidated Relay and Greeting neatly inside Tuning (Relay · Greeting · Audio & App)"
+  },
+  {
     "version": "1.0.5",
     "date": "2026-12-31T04:56:43Z",
     "notes": "- Minimal monochrome OLED redesign across Voicemail, Greeting, Relay, and Settings\n- Clean Apple-inspired incoming Call Pickup & Live Voicemail screen with contact photo support, unboxed Message/Voicemail controls, and flat matte Decline/Accept buttons\n- Flat edge-to-edge bottom navigation, monochrome waveform scrubbers, inline transcripts, and collapsible fallback audio settings"

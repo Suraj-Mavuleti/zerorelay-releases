@@ -1,12 +1,12 @@
 {
-  "version": "1.0.5",
-  "notes": "- Minimal monochrome OLED redesign across Voicemail, Greeting, Relay, and Settings\n- Clean Apple-inspired incoming Call Pickup & Live Voicemail screen with contact photo support, unboxed Message/Voicemail controls, and flat matte Decline/Accept buttons\n- Flat edge-to-edge bottom navigation, monochrome waveform scrubbers, inline transcripts, and collapsible fallback audio settings",
-  "apk": "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.5",
-  "size": 14437492,
-  "sha256": "c03a62456e8368d3cd58e3ccae52a2f9be0e73b92d926a1d058f0b39fb530f5f",
+  "version": "1.0.6",
+  "notes": "- Added full Calls (Recents) tab with All/Missed filter, consecutive call grouping, durations, and one-tap callbacks\n- Added Contacts tab with live search, Favorites filter, A–Z sections, thumbnails, and multi-number contact sheet\n- Consolidated Relay and Greeting neatly inside Tuning (Relay · Greeting · Audio & App)",
+  "apk": "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.6",
+  "size": 14486638,
+  "sha256": "4154083aed34e00d8578ec64f7c243f862892377fd2f81a0d93b8dac703b9a55",
   "mirrors": [
-    "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.5",
+    "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.6",
     "https://raw.githubusercontent.com/Suraj-Mavuleti/zerorelay-releases/main/zero-relay/download/ZeroRelay.apk",
-    "https://github.com/Suraj-Mavuleti/zerorelay-releases/releases/download/v1.0.5/ZeroRelay-1.0.5.apk"
+    "https://github.com/Suraj-Mavuleti/zerorelay-releases/releases/download/v1.0.6/ZeroRelay-1.0.6.apk"
   ]
 }
