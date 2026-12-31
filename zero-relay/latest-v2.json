@@ -1,12 +1,12 @@
 {
-  "version": "1.0.6",
-  "notes": "- Added full Calls (Recents) tab with All/Missed filter, consecutive call grouping, durations, and one-tap callbacks\n- Added Contacts tab with live search, Favorites filter, A–Z sections, thumbnails, and multi-number contact sheet\n- Consolidated Relay and Greeting neatly inside Tuning (Relay · Greeting · Audio & App)",
-  "apk": "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.6",
-  "size": 14486638,
-  "sha256": "4154083aed34e00d8578ec64f7c243f862892377fd2f81a0d93b8dac703b9a55",
+  "version": "1.0.7",
+  "notes": "- Built-in first-party Caller ID & Spam Shield: carrier CNAP & STIR/SHAKEN, offline carrier/region lookup, India TRAI 140 telemarketer flagging, TRAI 160 verified banking/service detection, and on-device voicemail name learning\n- Truecaller-style number lookup bar, Spam filter, Caller ID detail/tagging/blocking sheet, and native Android CallScreeningService support\n- New monochrome Slashed Zero (Ø) obsidian app icon, Android 13+ themed monochrome icon, and matching notification glyph",
+  "apk": "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.7",
+  "size": 16803990,
+  "sha256": "d6d90fd69dfbdf7188e3d8438fa8ea2bd8e37647865a1de9c3f8975c088e0183",
   "mirrors": [
-    "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.6",
+    "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.7",
     "https://raw.githubusercontent.com/Suraj-Mavuleti/zerorelay-releases/main/zero-relay/download/ZeroRelay.apk",
-    "https://github.com/Suraj-Mavuleti/zerorelay-releases/releases/download/v1.0.6/ZeroRelay-1.0.6.apk"
+    "https://github.com/Suraj-Mavuleti/zerorelay-releases/releases/download/v1.0.7/ZeroRelay-1.0.7.apk"
   ]
 }
