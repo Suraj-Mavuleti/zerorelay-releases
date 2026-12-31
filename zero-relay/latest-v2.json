@@ -1,12 +1,12 @@
 {
-  "version": "1.0.4",
-  "notes": "- Broadcast-grade voice loudness normalization (WavVoiceNormalizer) for crystal-clear caller playback on quiet cellular VOICE_DOWNLINK streams without affecting live transcription\n- Transparent auto-boost for existing Inbox voicemails on first playback + gentle LoudnessEnhancer lift\n- Android 13 (API 33) & Xiaomi MIUI 14 compatibility fix for AudioTrack.Builder.setContext and MediaTek incall_music_uplink Telephony TX routing\n- Improved setsid daemon launch and MIUI USB Charging-only persistence guidance",
-  "apk": "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.4",
-  "size": 14437482,
-  "sha256": "02961189278ed588b44b1aa274c1c5645f5cf9c4b679702bb17de1d8750d5a0a",
+  "version": "1.0.5",
+  "notes": "- Minimal monochrome OLED redesign across Voicemail, Greeting, Relay, and Settings\n- Clean Apple-inspired incoming Call Pickup & Live Voicemail screen with contact photo support, unboxed Message/Voicemail controls, and flat matte Decline/Accept buttons\n- Flat edge-to-edge bottom navigation, monochrome waveform scrubbers, inline transcripts, and collapsible fallback audio settings",
+  "apk": "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.5",
+  "size": 14437492,
+  "sha256": "c03a62456e8368d3cd58e3ccae52a2f9be0e73b92d926a1d058f0b39fb530f5f",
   "mirrors": [
-    "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.4",
+    "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.5",
     "https://raw.githubusercontent.com/Suraj-Mavuleti/zerorelay-releases/main/zero-relay/download/ZeroRelay.apk",
-    "https://github.com/Suraj-Mavuleti/zerorelay-releases/releases/download/v1.0.4/ZeroRelay-1.0.4.apk"
+    "https://github.com/Suraj-Mavuleti/zerorelay-releases/releases/download/v1.0.5/ZeroRelay-1.0.5.apk"
   ]
 }

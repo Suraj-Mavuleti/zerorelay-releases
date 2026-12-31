@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.0.5",
+    "date": "2026-12-31T04:56:43Z",
+    "notes": "- Minimal monochrome OLED redesign across Voicemail, Greeting, Relay, and Settings\n- Clean Apple-inspired incoming Call Pickup & Live Voicemail screen with contact photo support, unboxed Message/Voicemail controls, and flat matte Decline/Accept buttons\n- Flat edge-to-edge bottom navigation, monochrome waveform scrubbers, inline transcripts, and collapsible fallback audio settings"
+  },
+  {
     "version": "1.0.4",
     "date": "2026-12-31T04:20:16Z",
     "notes": "- Broadcast-grade voice loudness normalization (WavVoiceNormalizer) for crystal-clear caller playback on quiet cellular VOICE_DOWNLINK streams without affecting live transcription\n- Transparent auto-boost for existing Inbox voicemails on first playback + gentle LoudnessEnhancer lift\n- Android 13 (API 33) & Xiaomi MIUI 14 compatibility fix for AudioTrack.Builder.setContext and MediaTek incall_music_uplink Telephony TX routing\n- Improved setsid daemon launch and MIUI USB Charging-only persistence guidance"
