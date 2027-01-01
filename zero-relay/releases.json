@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.0.10",
+    "date": "2027-01-01T16:28:00Z",
+    "notes": "- Auto-stop voicemail recording on caller silence (~6s) with trailing dead-air WAV trimming and blank hangup clip skipping\n- Post-reboot Silent Engine safety guard in Tuning -> Relay + quiet reminder notification if UID 2000 daemon is offline after reboot\n- Voicemail search across callers & transcripts, tap-to-copy transcripts, one-tap OTP copy & callback chips, Android AudioFocus, and proximity raise-to-ear earpiece playback\n- Built-in silent Live Call Recording (via existing UID 2000 engine, saved under Voicemail -> Recordings) and one-tap local .zip Backup & Restore in Tuning -> App\n- Start Video Call button across the 3x2 Active Call grid, Dialpad, Contacts, and Caller ID sheet (native carrier ViLTE + WhatsApp option)"
+  },
+  {
     "version": "1.0.9",
     "date": "2027-01-01T15:48:00Z",
     "notes": "- Proximity sensor screen-off wake lock during Earpiece calls (prevents accidental cheek taps)\n- Bluetooth/Headset/Speaker Audio Output picker, Call Hold button, and Call Waiting / Swap support for 2nd incoming calls\n- T9 Smart Dialpad with instant contact matches, live Caller ID hints, and long-press 0 for +\n- Live ContentObserver auto-refresh for Calls & Contacts, A–Z quick-scroll rail in Contacts, one-tap WhatsApp shortcuts, and grouped call breakdown with individual call deletion & 4.5s Undo bar"
