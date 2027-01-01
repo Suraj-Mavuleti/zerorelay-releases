@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.0.9",
+    "date": "2027-01-01T15:48:00Z",
+    "notes": "- Proximity sensor screen-off wake lock during Earpiece calls (prevents accidental cheek taps)\n- Bluetooth/Headset/Speaker Audio Output picker, Call Hold button, and Call Waiting / Swap support for 2nd incoming calls\n- T9 Smart Dialpad with instant contact matches, live Caller ID hints, and long-press 0 for +\n- Live ContentObserver auto-refresh for Calls & Contacts, A–Z quick-scroll rail in Contacts, one-tap WhatsApp shortcuts, and grouped call breakdown with individual call deletion & 4.5s Undo bar"
+  },
+  {
     "version": "1.0.8",
     "date": "2027-01-01T12:08:30Z",
     "notes": "- Added single-call deletion in Calls (swipe left with confirmation, long-press, or Delete this call from history inside the info sheet — removes only that call entry without touching the rest of your history)\n- Added WRITE_CALL_LOG permission with automatic one-time prompt if needed"

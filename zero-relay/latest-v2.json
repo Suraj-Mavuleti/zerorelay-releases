@@ -1,12 +1,12 @@
 {
-  "version": "1.0.8",
-  "notes": "- Added single-call deletion in Calls (swipe left with confirmation, long-press, or Delete this call from history inside the info sheet — removes only that call entry without touching the rest of your history)\n- Added WRITE_CALL_LOG permission with automatic one-time prompt if needed",
-  "apk": "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.8",
-  "size": 16820414,
-  "sha256": "525da303f6636b9c7c1ddc198538782f9282b437a358b7d2eb5304d9e4536737",
+  "version": "1.0.9",
+  "notes": "- Proximity sensor screen-off wake lock during Earpiece calls (prevents accidental cheek taps)\n- Bluetooth/Headset/Speaker Audio Output picker, Call Hold button, and Call Waiting / Swap support for 2nd incoming calls\n- T9 Smart Dialpad with instant contact matches, live Caller ID hints, and long-press 0 for +\n- Live ContentObserver auto-refresh for Calls & Contacts, A–Z quick-scroll rail in Contacts, one-tap WhatsApp shortcuts, and grouped call breakdown with individual call deletion & 4.5s Undo bar",
+  "apk": "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.9",
+  "size": 16869570,
+  "sha256": "d9e6f0313c95f3d57b1e6796686b5177c9905cc0521210b40be3af7b6e10602d",
   "mirrors": [
-    "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.8",
+    "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.9",
     "https://raw.githubusercontent.com/Suraj-Mavuleti/zerorelay-releases/main/zero-relay/download/ZeroRelay.apk",
-    "https://github.com/Suraj-Mavuleti/zerorelay-releases/releases/download/v1.0.8/ZeroRelay-1.0.8.apk"
+    "https://github.com/Suraj-Mavuleti/zerorelay-releases/releases/download/v1.0.9/ZeroRelay-1.0.9.apk"
   ]
 }
