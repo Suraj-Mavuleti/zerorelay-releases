@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.0.8",
+    "date": "2027-01-01T12:08:30Z",
+    "notes": "- Added single-call deletion in Calls (swipe left with confirmation, long-press, or Delete this call from history inside the info sheet — removes only that call entry without touching the rest of your history)\n- Added WRITE_CALL_LOG permission with automatic one-time prompt if needed"
+  },
+  {
     "version": "1.0.7",
     "date": "2026-12-31T06:19:00Z",
     "notes": "- Built-in first-party Caller ID & Spam Shield: carrier CNAP & STIR/SHAKEN, offline carrier/region lookup, India TRAI 140 telemarketer flagging, TRAI 160 verified banking/service detection, and on-device voicemail name learning\n- Truecaller-style number lookup bar, Spam filter, Caller ID detail/tagging/blocking sheet, and native Android CallScreeningService support\n- New monochrome Slashed Zero (Ø) obsidian app icon, Android 13+ themed monochrome icon, and matching notification glyph"
