@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.0.12",
+    "date": "2027-01-02T11:05:00Z",
+    "notes": "- Redesigned Call Screen (Option 9 VisionOS Glass Pod) with clean refined timer placed below the carrier line\n- Incoming Call now uses Slide-to-Answer only (zero Decline button) with Message & Voicemail above\n- Added in-call Add Call (searchable Contacts + Keypad sheet) and Merge Conference support alongside Hold & Swap\n- Voicemail-screened calls (without barge-in) are now automatically reclassified and shown as Missed calls instead of Answered\n- Option 5 polish: draggable 4-corner snap Video PiP, call connect & disconnect haptic feedback, and editable Call Notes on voicemails & recordings"
+  },
+  {
     "version": "1.0.11",
     "date": "2027-01-02T10:07:00Z",
     "notes": "- Fixed native carrier ViLTE video calling so both local camera preview and remote peer video render cleanly (Camera2 permission, VideoCall.Callback, preview & display surfaces, front/back camera flip, camera pause, Audio Only switch, and auto-speaker)\n- Fixed Tuning -> Greeting crash caused by duplicate preset IDs after switching default greeting modes\n- Upgraded Call Window UI with blurred monochrome contact backdrop, top status capsule, monogram avatar, translucent glass 3x2 action grid, DTMF digit readout, and full-screen FaceTime-style Video Call overlay with floating self-view PiP"
@@ -12,22 +17,22 @@
   {
     "version": "1.0.9",
     "date": "2027-01-01T15:48:00Z",
-    "notes": "- Proximity sensor screen-off wake lock during Earpiece calls (prevents accidental cheek taps)\n- Bluetooth/Headset/Speaker Audio Output picker, Call Hold button, and Call Waiting / Swap support for 2nd incoming calls\n- T9 Smart Dialpad with instant contact matches, live Caller ID hints, and long-press 0 for +\n- Live ContentObserver auto-refresh for Calls & Contacts, A–Z quick-scroll rail in Contacts, one-tap WhatsApp shortcuts, and grouped call breakdown with individual call deletion & 4.5s Undo bar"
+    "notes": "- Proximity sensor screen-off wake lock during Earpiece calls (prevents accidental cheek taps)\n- Bluetooth/Headset/Speaker Audio Output picker, Call Hold button, and Call Waiting / Swap support for 2nd incoming calls\n- T9 Smart Dialpad with instant contact matches, live Caller ID hints, and long-press 0 for +\n- Live ContentObserver auto-refresh for Calls & Contacts, A\u2013Z quick-scroll rail in Contacts, one-tap WhatsApp shortcuts, and grouped call breakdown with individual call deletion & 4.5s Undo bar"
   },
   {
     "version": "1.0.8",
     "date": "2027-01-01T12:08:30Z",
-    "notes": "- Added single-call deletion in Calls (swipe left with confirmation, long-press, or Delete this call from history inside the info sheet — removes only that call entry without touching the rest of your history)\n- Added WRITE_CALL_LOG permission with automatic one-time prompt if needed"
+    "notes": "- Added single-call deletion in Calls (swipe left with confirmation, long-press, or Delete this call from history inside the info sheet \u2014 removes only that call entry without touching the rest of your history)\n- Added WRITE_CALL_LOG permission with automatic one-time prompt if needed"
   },
   {
     "version": "1.0.7",
     "date": "2026-12-31T06:19:00Z",
-    "notes": "- Built-in first-party Caller ID & Spam Shield: carrier CNAP & STIR/SHAKEN, offline carrier/region lookup, India TRAI 140 telemarketer flagging, TRAI 160 verified banking/service detection, and on-device voicemail name learning\n- Truecaller-style number lookup bar, Spam filter, Caller ID detail/tagging/blocking sheet, and native Android CallScreeningService support\n- New monochrome Slashed Zero (Ø) obsidian app icon, Android 13+ themed monochrome icon, and matching notification glyph"
+    "notes": "- Built-in first-party Caller ID & Spam Shield: carrier CNAP & STIR/SHAKEN, offline carrier/region lookup, India TRAI 140 telemarketer flagging, TRAI 160 verified banking/service detection, and on-device voicemail name learning\n- Truecaller-style number lookup bar, Spam filter, Caller ID detail/tagging/blocking sheet, and native Android CallScreeningService support\n- New monochrome Slashed Zero (\u00d8) obsidian app icon, Android 13+ themed monochrome icon, and matching notification glyph"
   },
   {
     "version": "1.0.6",
     "date": "2026-12-31T05:23:30Z",
-    "notes": "- Added full Calls (Recents) tab with All/Missed filter, consecutive call grouping, durations, and one-tap callbacks\n- Added Contacts tab with live search, Favorites filter, A–Z sections, thumbnails, and multi-number contact sheet\n- Consolidated Relay and Greeting neatly inside Tuning (Relay · Greeting · Audio & App)"
+    "notes": "- Added full Calls (Recents) tab with All/Missed filter, consecutive call grouping, durations, and one-tap callbacks\n- Added Contacts tab with live search, Favorites filter, A\u2013Z sections, thumbnails, and multi-number contact sheet\n- Consolidated Relay and Greeting neatly inside Tuning (Relay \u00b7 Greeting \u00b7 Audio & App)"
   },
   {
     "version": "1.0.5",
@@ -42,7 +47,7 @@
   {
     "version": "1.0.2",
     "date": "2026-12-31T03:56:03Z",
-    "notes": "- Built-in first-party Silent Digital Audio Engine (UID 2000 daemon compiled inside ZeroRelay — zero third-party apps, no root)\n- 100% silent voicemail screening on your phone: speakerphone stays OFF, physical mic stays muted so callers never hear your voice\n- Digital telephony uplink injection with 3 selectable HAL strategies (Call Assistant, In-Call Music, Voice Comm) + live HAL Diagnostics in Tuning\n- Digital VOICE_DOWNLINK / VOICE_CALL caller capture with lossless WAV recording and on-device live transcription\n- Clean post-call audio restore without forcing speakerphone on"
+    "notes": "- Built-in first-party Silent Digital Audio Engine (UID 2000 daemon compiled inside ZeroRelay \u2014 zero third-party apps, no root)\n- 100% silent voicemail screening on your phone: speakerphone stays OFF, physical mic stays muted so callers never hear your voice\n- Digital telephony uplink injection with 3 selectable HAL strategies (Call Assistant, In-Call Music, Voice Comm) + live HAL Diagnostics in Tuning\n- Digital VOICE_DOWNLINK / VOICE_CALL caller capture with lossless WAV recording and on-device live transcription\n- Clean post-call audio restore without forcing speakerphone on"
   },
   {
     "version": "1.0.1",

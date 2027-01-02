@@ -1,12 +1,12 @@
 {
-  "version": "1.0.11",
-  "notes": "- Fixed native carrier ViLTE video calling so both local camera preview and remote peer video render cleanly (Camera2 permission, VideoCall.Callback, preview & display surfaces, front/back camera flip, camera pause, Audio Only switch, and auto-speaker)\n- Fixed Tuning -> Greeting crash caused by duplicate preset IDs after switching default greeting modes\n- Upgraded Call Window UI with blurred monochrome contact backdrop, top status capsule, monogram avatar, translucent glass 3x2 action grid, DTMF digit readout, and full-screen FaceTime-style Video Call overlay with floating self-view PiP",
-  "apk": "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.11",
-  "size": 16967928,
-  "sha256": "e89dfc42788b24982f61131332e309b9f1d1e3ac908049f865cee9664c064e21",
+  "version": "1.0.12",
+  "notes": "- Redesigned Call Screen (Option 9 VisionOS Glass Pod) with clean refined timer placed below the carrier line\n- Incoming Call now uses Slide-to-Answer only (zero Decline button) with Message & Voicemail above\n- Added in-call Add Call (searchable Contacts + Keypad sheet) and Merge Conference support alongside Hold & Swap\n- Voicemail-screened calls (without barge-in) are now automatically reclassified and shown as Missed calls instead of Answered\n- Option 5 polish: draggable 4-corner snap Video PiP, call connect & disconnect haptic feedback, and editable Call Notes on voicemails & recordings",
+  "apk": "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.12",
+  "size": 17000692,
+  "sha256": "687e75f4e52a2d8e7e079eeeacef09937a8526aa693259a86bef047cba126a60",
   "mirrors": [
-    "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.11",
+    "https://suraj-mavuleti.github.io/zerorelay-releases/zero-relay/download/ZeroRelay.apk?v=1.0.12",
     "https://raw.githubusercontent.com/Suraj-Mavuleti/zerorelay-releases/main/zero-relay/download/ZeroRelay.apk",
-    "https://github.com/Suraj-Mavuleti/zerorelay-releases/releases/download/v1.0.11/ZeroRelay-1.0.11.apk"
+    "https://github.com/Suraj-Mavuleti/zerorelay-releases/releases/download/v1.0.12/ZeroRelay-1.0.12.apk"
   ]
 }
