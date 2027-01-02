@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.0.11",
+    "date": "2027-01-02T10:07:00Z",
+    "notes": "- Fixed native carrier ViLTE video calling so both local camera preview and remote peer video render cleanly (Camera2 permission, VideoCall.Callback, preview & display surfaces, front/back camera flip, camera pause, Audio Only switch, and auto-speaker)\n- Fixed Tuning -> Greeting crash caused by duplicate preset IDs after switching default greeting modes\n- Upgraded Call Window UI with blurred monochrome contact backdrop, top status capsule, monogram avatar, translucent glass 3x2 action grid, DTMF digit readout, and full-screen FaceTime-style Video Call overlay with floating self-view PiP"
+  },
+  {
     "version": "1.0.10",
     "date": "2027-01-01T16:28:00Z",
     "notes": "- Auto-stop voicemail recording on caller silence (~6s) with trailing dead-air WAV trimming and blank hangup clip skipping\n- Post-reboot Silent Engine safety guard in Tuning -> Relay + quiet reminder notification if UID 2000 daemon is offline after reboot\n- Voicemail search across callers & transcripts, tap-to-copy transcripts, one-tap OTP copy & callback chips, Android AudioFocus, and proximity raise-to-ear earpiece playback\n- Built-in silent Live Call Recording (via existing UID 2000 engine, saved under Voicemail -> Recordings) and one-tap local .zip Backup & Restore in Tuning -> App\n- Start Video Call button across the 3x2 Active Call grid, Dialpad, Contacts, and Caller ID sheet (native carrier ViLTE + WhatsApp option)"
